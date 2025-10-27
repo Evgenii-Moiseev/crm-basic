@@ -1,0 +1,150 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Skb.</title>
+  <link rel="stylesheet" href="css/normalize.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-QWTKZyjpPEjISv5WaRU9OFeRpok6YctnYmDr5pNlyT2bRjXh0JMhjY6hW+ALEwIH" crossorigin="anonymous">
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/choices.js@9.0.1/public/assets/styles/choices.min.css" />
+  <link rel="stylesheet" href="css/style.css">
+  <link rel="stylesheet" href="css/media.css">
+</head>
+
+<body>
+
+  <header class="header">
+    <div class="container header__container">
+      <div class="header__content">
+        <a href="#" class="header__logo">
+          <img src="img/logo.svg" alt="Логотип компании Skb" class="header__img">
+        </a>
+        <form id="search-form" action="" class="input-group">
+          <input id="search-input" type="text" class="header__input form-control rounded-0"
+            placeholder="Введите запрос">
+        </form>
+      </div>
+    </div>
+  </header>
+
+  <main class="main">
+    <section class="clients">
+      <div class="container clients__container">
+        <div class="clients__content">
+
+          <h2 class="clients__title">
+            Клиенты
+          </h2>
+
+          <div class="client__table-wrapper">
+            <div id="table-loader" class="client__table-loader visually-hidden"></div>
+            <table id="table" class="clients__table">
+              <thead>
+                <tr>
+                  <th id="thead-id" class="clients__thead ps-4 sort__initial" scope="col" style="cursor: pointer;">
+                    <span>ID</span>
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g clip-path="url(#clip0_121_2493)">
+                        <path d="M10 6L9.295 5.295L6.5 8.085L6.5 2H5.5L5.5 8.085L2.71 5.29L2 6L6 10L10 6Z"
+                          fill="#9873FF" />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_121_2493">
+                          <rect width="12" height="12" fill="white" />
+                        </clipPath>
+                      </defs>
+                    </svg>
+                  </th>
+                  <th id="thead-name" class="clients__thead sort__initial" scope="col" style="cursor: pointer;">
+                    <span>Фамилия Имя Отчество</span>
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g clip-path="url(#clip0_121_2493)">
+                        <path d="M10 6L9.295 5.295L6.5 8.085L6.5 2H5.5L5.5 8.085L2.71 5.29L2 6L6 10L10 6Z"
+                          fill="#9873FF" />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_121_2493">
+                          <rect width="12" height="12" fill="white" />
+                        </clipPath>
+                      </defs>
+                    </svg>
+                    <span class="cliients__thead--small">А-Я</span>
+                  </th>
+                  <th id="thead-created" class="clients__thead clients__date-header sort__initial" scope="col"
+                    style="cursor: pointer;">
+                    <span>Дата и&nbsp;время создания</span>
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g clip-path="url(#clip0_121_2493)">
+                        <path d="M10 6L9.295 5.295L6.5 8.085L6.5 2H5.5L5.5 8.085L2.71 5.29L2 6L6 10L10 6Z"
+                          fill="#9873FF" />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_121_2493">
+                          <rect width="12" height="12" fill="white" />
+                        </clipPath>
+                      </defs>
+                    </svg>
+                  </th>
+                  <th id="thead-updated" class="clients__thead clients__date-header sort__initial" scope="col"
+                    style="cursor: pointer;">
+                    <span>Последние изменения</span>
+                    <svg width="12" height="12" viewBox="0 0 12 12" fill="none" xmlns="http://www.w3.org/2000/svg">
+                      <g clip-path="url(#clip0_121_2493)">
+                        <path d="M10 6L9.295 5.295L6.5 8.085L6.5 2H5.5L5.5 8.085L2.71 5.29L2 6L6 10L10 6Z"
+                          fill="#9873FF" />
+                      </g>
+                      <defs>
+                        <clipPath id="clip0_121_2493">
+                          <rect width="12" height="12" fill="white" />
+                        </clipPath>
+                      </defs>
+                    </svg>
+                  </th>
+                  <th id="thead-contacts" class="clients__thead clients__thead-contacts" scope="col">
+                    <span>Контакты</span>
+                  </th>
+                  <th id="thead-actions" class="clients__thead" scope="col">
+                    <span>Действия</span>
+                  </th>
+                </tr>
+              </thead>
+              <tbody id="tbody" class="clients__tbody">
+              </tbody>
+            </table>
+          </div>
+
+          <div id="loader" class="clients__loader visually-hidden">
+            <div class="clients__loader-img">
+              <div class="spinner-border" role="status"></div>
+            </div>
+          </div>
+        </div>
+
+        <div class="clients__btn-wrapper">
+          <button id="add-button" class="button clients__btn">
+            <svg class="btn__img" width="23" height="16" viewBox="0 0 23 16" fill="none"
+              xmlns="http://www.w3.org/2000/svg">
+              <path
+                d="M14.5 8C16.71 8 18.5 6.21 18.5 4C18.5 1.79 16.71 0 14.5 0C12.29 0 10.5 1.79 10.5 4C10.5 6.21 12.29 8 14.5 8ZM5.5 6V3H3.5V6H0.5V8H3.5V11H5.5V8H8.5V6H5.5ZM14.5 10C11.83 10 6.5 11.34 6.5 14V16H22.5V14C22.5 11.34 17.17 10 14.5 10Z"
+                fill="" />
+            </svg>
+            Добавить клиента
+          </button>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <div id="overlay"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-YvpcrYf0tY3lHB60NNkmXc5s9fDVZLESaAA55NDzOxhy9GkcIdslK1eN7N6jIeHz"
+    crossorigin="anonymous"></script>
+  <script src="https://cdn.jsdelivr.net/npm/choices.js@9.0.1/public/assets/scripts/choices.min.js"></script>
+  <script src="main.js"></script>
+</body>
+
+</html>
