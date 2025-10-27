@@ -20,5 +20,25 @@
 
 После запуска сервера API будет доступен по пути `http://localhost:3000`. После этого можно открыть index.html из папки CRM-FRONTEND
 
-
 ## Скриншоты
+
+- Таблица клиентов
+
+<img width="1203" height="659" alt="Таблица клиентов" src="https://github.com/user-attachments/assets/c990c34d-44df-4f8b-a077-54399e53a417" />
+
+- Форма добавления нового клиента
+  
+<img width="1504" height="1104" alt="Форма добавления нового клиента" src="https://github.com/user-attachments/assets/c9286db0-5e9d-4f3e-806e-6b78461c61fc" />
+
+- Форма добавления нового клиента с валидацией введенных данных
+  
+<img width="1511" height="1125" alt="Форма добавления нового клиента с валидацией" src="https://github.com/user-attachments/assets/f404311a-7d12-4bbb-9480-e6d83abeba8f" />
+
+- Форма редактирования данных клиента
+  
+<img width="1514" height="1124" alt="Форма редактирования данных клиента" src="https://github.com/user-attachments/assets/8071101b-c2da-4d12-b2e1-68bc31f871e4" />
+
+- Подтверждение удаления клиента
+
+  <img width="1510" height="1070" alt="Подтверждение удаления клиента" src="https://github.com/user-attachments/assets/518f8435-942c-4ab7-8fc3-82ecf73ec434" />
+
